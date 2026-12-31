@@ -93,3 +93,8 @@ zenith/data/           world map, town index, icon
 * Automatic explanations: check each report against Starlink and ISS passes, rocket launches, air
   traffic (ADS-B) and planet positions.
 * More sources: MUFON, GEIPAN (France) and the US National Archives UAP records.
+
+## Licence
+
+Proprietary. Copyright (c) 2026 Kriss M6OER, all rights reserved. No use, copying, changing or sharing without his
+written permission: [LICENSE](LICENSE).
